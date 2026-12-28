@@ -1,0 +1,42 @@
+Assignment {friendName = "magerquark", friendCountryCode = Nothing, gameName = "Supraland", link = "...WPWLK"}
+Assignment {friendName = "Makina", friendCountryCode = Just "US", gameName = "Hunt: Showdown 1896", link = "...RX9NW"}
+Assignment {friendName = "The ZooZ - Allkeyshop", friendCountryCode = Just "PT", gameName = "Clatter", link = "...A8LTG"}
+Assignment {friendName = "proudlarry", friendCountryCode = Just "US", gameName = "Regular Human Basketball", link = "...46N7E"}
+Assignment {friendName = "ArmyXomuiL", friendCountryCode = Just "RU", gameName = "Biped", link = "...YCYMI"}
+Assignment {friendName = "WonderRabbit", friendCountryCode = Just "AU", gameName = "VoidExpanse", link = "...WFD20"}
+Assignment {friendName = "miketsoft", friendCountryCode = Just "UA", gameName = "60 Parsecs!", link = "...DWAKR"}
+Assignment {friendName = "Lucky", friendCountryCode = Nothing, gameName = "Hearts of Iron IV", link = "...4EFEI"}
+Assignment {friendName = "aikeN", friendCountryCode = Just "FR", gameName = "Marvel's Guardians of the Galaxy", link = "...KCBKZ"}
+Assignment {friendName = "Stubbsy", friendCountryCode = Just "GB", gameName = "911 Operator - Special Resources DLC", link = "...F9EJX"}
+Assignment {friendName = "jeff spicoli", friendCountryCode = Just "HU", gameName = "Chants of Sennaar", link = "...W37YR"}
+Assignment {friendName = "RoughOggy", friendCountryCode = Nothing, gameName = "Last Oasis", link = "...K07HH"}
+Assignment {friendName = "vicdaddy", friendCountryCode = Nothing, gameName = "Shadow Gambit: The Cursed Crew", link = "...DALYF"}
+Assignment {friendName = "Bowling4Kleers", friendCountryCode = Just "US", gameName = "Speed Brawl", link = "...BHL7T"}
+Assignment {friendName = "Varmit", friendCountryCode = Just "PL", gameName = "WARSAW", link = "...GhuYA"}
+Assignment {friendName = "\1040\1083\1077\1082\1089\1072\1085\1076\1088", friendCountryCode = Nothing, gameName = "Bleed 2", link = "...LAY34"}
+Assignment {friendName = "assoron", friendCountryCode = Nothing, gameName = "Dungeons 3", link = "...Y4VTM"}
+Assignment {friendName = "Atlan", friendCountryCode = Just "DE", gameName = "Verdun", link = "...LWFCZ"}
+Assignment {friendName = "unbreakebel", friendCountryCode = Nothing, gameName = "Katana Zero", link = "...DF3VM"}
+Assignment {friendName = "Yokai", friendCountryCode = Nothing, gameName = "Midnight Fight Express", link = "...T0JNW"}
+Assignment {friendName = "GiRaf", friendCountryCode = Just "DE", gameName = "Nobody Saves the World", link = "...DCK7N"}
+Assignment {friendName = "Destrudo", friendCountryCode = Nothing, gameName = "Lacuna \8211 A Sci-Fi Noir Adventure", link = "...JGRXJ"}
+Assignment {friendName = "Akay4444", friendCountryCode = Just "US", gameName = "Company of Heroes", link = "...QX9AG"}
+Assignment {friendName = "chacaldor", friendCountryCode = Just "JP", gameName = "Call of Duty\174: WWII", link = "...KZA53"}
+Assignment {friendName = "Sheep", friendCountryCode = Just "DE", gameName = "Jagged Alliance 3", link = "...4X567"}
+Assignment {friendName = "Look", friendCountryCode = Nothing, gameName = "Quantum Break", link = "...T800J"}
+Assignment {friendName = "[BLG] Dvache", friendCountryCode = Just "US", gameName = "Song of Horror: Complete Edition", link = "...63JIT"}
+Assignment {friendName = "Box-of-Wonders", friendCountryCode = Just "UA", gameName = "Brutal Legend", link = "...JTYKM"}
+Assignment {friendName = "simfri", friendCountryCode = Nothing, gameName = "Temtem", link = "...ChxT6"}
+Assignment {friendName = "ivylin1997", friendCountryCode = Nothing, gameName = "Dimension Jump", link = "...Ty8sy"}
+Assignment {friendName = "Catherine Chu", friendCountryCode = Nothing, gameName = "I'm not a Monster", link = "...PrHvM"}
+Assignment {friendName = "Jose", friendCountryCode = Nothing, gameName = "Fobia - St. Dinfna Hotel", link = "...E087T"}
+Assignment {friendName = "Stealth\9829", friendCountryCode = Nothing, gameName = "Kholat", link = "...C2TG7"}
+Assignment {friendName = "Dax-chan", friendCountryCode = Just "DE", gameName = "Titan Quest: Anniversary Edition + Titan Quest: Ragnarok DLC", link = "...v5uP4"}
+Assignment {friendName = "=Snappy=", friendCountryCode = Nothing, gameName = "XCOM\174 2 + 2 DLC", link = "...MV47J"}
+Assignment {friendName = "brb -h", friendCountryCode = Just "RU", gameName = "ELEX", link = "...676BY"}
+Assignment {friendName = "snexalle", friendCountryCode = Nothing, gameName = "Sifu", link = "...G4R4I"}
+Assignment {friendName = "Lukas", friendCountryCode = Nothing, gameName = "Spiritfarer: Farewell Edition", link = "...EJYB8"}
+Assignment {friendName = "mr.simpson", friendCountryCode = Just "JP", gameName = "Sniper Elite V2", link = "...U4Hdt"}
+Assignment {friendName = "Lieryn", friendCountryCode = Just "BR", gameName = "Not for Broadcast", link = "...AWGIY"}
+Assignment {friendName = "Solidus", friendCountryCode = Just "IT", gameName = "Nobody Wants to Die", link = "...HPF3P"}
+Assignment {friendName = "Legendary", friendCountryCode = Just "SE", gameName = "Shin Megami Tensei V: Vengeance", link = "...FY9JK"}
